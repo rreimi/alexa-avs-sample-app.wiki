@@ -113,7 +113,7 @@ If you're having issues establishing a downchannel stream in your HTTP/2 connect
 
 ## Timeout Exception
 
-If you receive a timeout exception, it's likely that you are attempting to access AVS in an unsupported country.
+If you receive a timeout exception, you may be attempting to access AVS in an unsupported country. VPNs can also cause this issue. If you are accessing AVS from a supported country, first try at a different time. If you are still encountering this problem, [create an issue](https://github.com/alexa/alexa-avs-sample-app/issues/new).  
 
 ## Closed Channel Exception
 
