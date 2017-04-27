@@ -46,7 +46,7 @@ It's likely that `mvn install` failed. See if the output of `mvn -X install` pro
 
 **Linux/Mac/Windows**  
 
-* Run the following commands -- keep an eye on the outputs for any errors or failures:  
+* Run the following commands and keep an eye on the outputs for any errors or failures:  
   * `mvn clean`  
   * `mvn validate`
   * `mvn -X install`
