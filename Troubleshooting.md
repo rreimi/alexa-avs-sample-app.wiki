@@ -13,7 +13,7 @@ Don't see what you're looking for? Let us know! [Click here to open a new issue]
     * [SSL Issue](#SSL-issues)  
   * [Authorization Issues](#authorization-issues)  
     * [Android Companion App Issues](#android-companion-app-issues)  
-    * [Companion Service Issues (Node.js)](#companionservice-issues-node-js)  
+    * [Companion Service Issues (Node.js)](#companion-service-issues-node-js)  
 * [General Issues](#general-issues)  
   * [Downchannel Issues](#downchannel-issues)  
   * [Timeout Exception](#timeout-exception)  
