@@ -10,7 +10,7 @@ Don't see what you're looking for? Let us know! [Click here to open a new issue]
     * [Unable to Find AVSApp.class](#unable-to-find-avsappclass)  
     * [ProductID and DSN Don't Match](#productid-and-dsn-dont-match)  
     * [Unable to Load VLC Library](#unable-to-load-vlc-library)  
-    * [SSL Issue](#SSL-issues)  
+    * [SSL Issue](#ssl-issues)  
   * [Authorization Issues](#authorization-issues)  
     * [Companion Service Issues (Node.js)](#companion-service-issues-nodejs)  
     * [Android Companion App Issues](#android-companion-app-issues)  
