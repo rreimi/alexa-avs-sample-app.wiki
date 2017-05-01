@@ -80,7 +80,7 @@ If you encounter `Unable to load library 'vlc': Native library (linux-arm/libvlc
 
 ## Authorization Issues  
 
-### CompanionService Issues (Node.js)  
+### Companion Service Issues (Node.js)  
 
 If you see `We're sorry: An error occurred...`, here are a few things to check:  
 
