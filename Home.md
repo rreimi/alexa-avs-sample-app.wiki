@@ -59,11 +59,11 @@ This project provides a step-by-step walkthrough to help you build a **hands-fre
 
 You can set up this project on the following platforms. Please choose the platform you'd like to set this up on -
 
-* [Raspberry Pi](../Raspberry-Pi), or
-* [Linux](../Linux), or
-* [Mac](../Mac), or
-* [Windows](../Windows)
-* *New!* [Raspberry Pi + Conexant 2-Mic Development Kit for Amazon AVS](../Conexant2Mic-Raspberry-Pi)
+* [Raspberry Pi](../wiki/Raspberry-Pi), or
+* [Linux](../wiki/Linux), or
+* [Mac](../wiki/Mac), or
+* [Windows](../wiki/Windows)
+* *New!* [Raspberry Pi + Conexant 2-Mic Development Kit for Amazon AVS](../wiki/Conexant2Mic-Raspberry-Pi)
 
 ---
 
