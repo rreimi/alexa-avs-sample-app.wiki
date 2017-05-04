@@ -1,7 +1,8 @@
 * [Home](https://github.com/alexa/alexa-avs-sample-app/wiki)
 * **Step-by-step Guides**
   * [Raspberry Pi](Raspberry-Pi)
-  * [Raspberry Pi + Conexant](Conexant2Mic-Raspberry-Pi)
+  * [Raspberry Pi + Conexant 2-Mic](Conexant2Mic-Raspberry-Pi) 
+  * [Raspberry Pi + Conexant 4-Mic](https://github.com/conexant/alexa-avs-sample-app/wiki/Conexant4Mic-Raspberry-Pi) &#x1f517;
   * [Linux](Linux)
   * [Mac](Mac)
   * [Windows](Windows)
