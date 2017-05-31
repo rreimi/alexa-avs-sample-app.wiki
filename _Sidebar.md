@@ -1,12 +1,13 @@
 * [Home](https://github.com/alexa/alexa-avs-sample-app/wiki)
-* **Step-by-step Guides**
+* **Quick Start Guides**
   * [Raspberry Pi](Raspberry-Pi)
-  * [Raspberry Pi + Conexant 2-Mic](Conexant2Mic-Raspberry-Pi) 
-  * [Raspberry Pi + Conexant 4-Mic](https://github.com/conexant/alexa-avs-sample-app/wiki/Conexant4Mic-Raspberry-Pi) &#x1f517; 
-  * [Raspberry Pi + Microsemi AcuEdge](https://github.com/MicrosemiVoiceProcessing/ZLK38AVS/wiki/howto)
   * [Linux](Linux)
   * [Mac](Mac)
   * [Windows](Windows)
+* **Dev Kit Guides**  
+  * [Raspberry Pi + Conexant 2-Mic](Conexant2Mic-Raspberry-Pi) 
+  * [Raspberry Pi + Conexant 4-Mic](https://github.com/conexant/alexa-avs-sample-app/wiki/Conexant4Mic-Raspberry-Pi) &#x1f517; 
+  * [Raspberry Pi + Microsemi AcuEdge](https://github.com/MicrosemiVoiceProcessing/ZLK38AVS/wiki/howto) &#x1f517; 
 * **Extra Credit**
   * [Setup SSH & VNC](Setup-SSH-&-VNC)
   * [Raspberry Pi FAQs](Raspberry-Pi--FAQs)
