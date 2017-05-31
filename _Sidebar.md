@@ -2,7 +2,8 @@
 * **Step-by-step Guides**
   * [Raspberry Pi](Raspberry-Pi)
   * [Raspberry Pi + Conexant 2-Mic](Conexant2Mic-Raspberry-Pi) 
-  * [Raspberry Pi + Conexant 4-Mic](https://github.com/conexant/alexa-avs-sample-app/wiki/Conexant4Mic-Raspberry-Pi) &#x1f517;
+  * [Raspberry Pi + Conexant 4-Mic](https://github.com/conexant/alexa-avs-sample-app/wiki/Conexant4Mic-Raspberry-Pi) &#x1f517; 
+  * [Raspberry Pi + Microsemi AcuEdge](https://github.com/MicrosemiVoiceProcessing/ZLK38AVS/wiki/howto)
   * [Linux](Linux)
   * [Mac](Mac)
   * [Windows](Windows)
