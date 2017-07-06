@@ -23,6 +23,14 @@ Or you can prototype with these third-party dev kits -
 
 ## What's new?  
 
+**July 6, 2017:**
+
+*Updates*
+
+* The sample app has been updated to support Notifications.
+  * Enable the Quote Maker skill, located in the Alexa Skills Store to test Notifications with the AVS Sample App.
+* Added a login/logout button.
+
 **June 21, 2017:**  
 
 *Updates*
