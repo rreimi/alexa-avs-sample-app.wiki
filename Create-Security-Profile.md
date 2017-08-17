@@ -54,7 +54,7 @@ You are now ready to generate self-signed certificates.
 ---
 
 
-### 6.2 - Enable Security Profile
+### Enable Security Profile
 
 1. Open a web browser, and visit [https://developer.amazon.com/lwa/sp/overview.html](https://developer.amazon.com/lwa/sp/overview.html).  
 2. Near the top of the page, select the security profile you created earlier from the drop down menu and click **Confirm**.
