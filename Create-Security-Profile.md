@@ -3,7 +3,7 @@
 After you've registered for an Amazon developer account, you'll need to create an Alexa device and security profile. Make note of the following parameters as you go through setup, `ProductID`, `ClientID`, and `ClientSecret` -- you'll need these later.
 
 1. Login to Amazon Developer Portal - [developer.amazon.com](https://developer.amazon.com/login.html)
-2. Click on Apps & Services tab -> Alexa -> Alexa Voice Service -> Get Started
+2. Click Alexa -> Alexa Voice Service -> Get Started
 ![](assets/avs-navigation-new.png)
 3. Click **Create Product**.
 	![](assets/avs-choose-device.png)
