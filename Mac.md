@@ -1,4 +1,4 @@
-## On this page
+﻿## On this page
 
 1. [Prerequisites](#1---prerequisites)
 2. [Clone the Sample App](#2---clone-the-sample-app)
@@ -263,7 +263,7 @@ You're now ready to talk to Alexa. Go to "[Step 7 - Talk to Alexa](#7---talk-to-
 
 ## 7 - Talk to Alexa
 
-1. Click the **Start Listening** button and wait for the audio cue before you begin to speak. It may take a second or two for the connection to be made before you hear the audio cue.  
+1. Click once on the **Start Listening** button, after releasing the click, wait for the audio cue before you begin to speak. It may take a second or two for the connection to be made before you hear the audio cue.  
 2. Once you hear the audio cue, say **What's the weather in Seattle?** and wait. Alexa will send a [`StopCapture`](test) directive to the client when your intent is recognized. Then you will hear Alexa's response, which should be the current weather report for Seattle.   
 3. Click the **Start Listening** button and wait for the audio cue. Once you hear the cue, say **"Set a timer for 5 seconds"** and wait. You should receive a response from Alexa, which should be **"5 seconds starting now."** When 5 seconds have elapsed, the timer will go off. To stop the timer, press the **play/pause** button directly below **Start Listening**.
 4. The **previous**, **play/pause**, and **next** buttons demonstrate music button events. Music button events allow you to initiate changes in the playback stream without having to speak to Alexa. For example, you can press the **play/pause** button to pause and restart a track of music. To demonstrate the **play/pause** button, you can speak the following command: **Play DC101 on iHeartRadio**, then press the **play/pause** button. The music will pause in response to the button press. Press the **play/pause** button again to restart the music.

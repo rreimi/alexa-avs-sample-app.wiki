@@ -1,4 +1,4 @@
-## On this page
+﻿## On this page
 
 * [Overview](#overview)
 * [Required Hardware](#required-hardware)
@@ -222,7 +222,7 @@ Say "Alexa", then wait for the beep. Now say "what's the time?"
 
 Say "Alexa", then wait for the beep. Now say "what's the weather in Seattle?"
 
-If you prefer, you can also click on the "Listen" button, instead of using the wake word. Click the "Listen" button and wait for the audio cue before beginning to speak. It may take a second or two before you hear the audio cue.
+If you prefer, you can also click on the "Listen" button, instead of using the wake word. Click once on the "Listen" button, after releasing the click, wait for the audio cue before beginning to speak. It may take a second or two before you hear the audio cue.
 
 ---
 
