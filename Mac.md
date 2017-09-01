@@ -143,7 +143,7 @@ To build and run the Android companion app, follow these instructions:
    * Open a terminal window.
    * Change directories to `{REFERENCE_IMPLEMENTATION}/samples/androidCompanionApp/app/`   
    * Enter the following command: `keytool -genkey -v -keystore keystore.jks -alias androiddebugkey -keyalg RSA -sigalg SHA1withRSA -keysize 2048 -validity 10000`. You will be prompted to enter a password. Enter **android**. You will then be prompted to enter some information about yourself. After you've entered your personal information, you will be prompted for another password. Press Return to use **android** again.
-2. Get your Android app signature. In the same terminal window, enter the following command: `keytool -list -v -alias androiddebugkey -keystore keystore.jks`. You will be prompted for a password. Enter **android**. When the `keytool` command returns, save the **MD5 certificate fingerprint**.
+2. Get your Android app signature. In the same terminal window, enter the following command: `keytool -list -v -alias androiddebugkey -keystore keystore.jks`. You will be prompted for a password. Enter **android**. When the `keytool` command returns, save the **MD5 certificate fingerprint** and the **SHA256 certificate fingerprint**.
 3. Log in to the [Amazon developer portal](https://developer.amazon.com/login.html).
 4. In the top navigation, click **Alexa** then select **Alexa Voice Service**. Find your project, and click **Edit**, then navigate to the **Security Profile** tab.
 5. From the drop down, select the security profile you created in [Getting Started]().
@@ -151,7 +151,8 @@ To build and run the Android companion app, follow these instructions:
 7. Enter the following information:  
    * **API Key Name:** "Alexa Voice Service Test Android App"
    * **Package:** com.amazon.alexa.avs.companion
-   * **Signature:** The MD5 fingerprint you saved in step 2.
+   * **MD5 Signature:** The MD5 fingerprint you saved in step 2.
+   * **SHA256 Signature:** The SHA256 fingerprint you saved in step 2.
 8. Click **Add an API Key**.
 9. Copy the generated key into a text file and save it as `{REFERENCE_IMPLEMENTATION}/samples/androidCompanionApp/app/src/main/assets/api_key.txt`. You will need to create the **assets** folder.  
 **Note:** Be mindful of whitespace in the path.
@@ -202,7 +203,7 @@ Now that you've set up your companion site (server)/companion app for authentica
 
     `productId`: Enter my_device as a string.
     `dsn`: Enter the same alphanumeric string that you entered for the unique product identifier in the products object in the server's config.js as a string. For example, use 123456.
-    `provisioningMethod`: If you want to use either the Android or iOS sample app, enter companionApp. Otherwise, enter companionService.
+    `provisioningMethod`: If you want to use either the Android or iOS sample app, enter `companionApp`. Otherwise, enter `companionService`.
 
 2. Save the config.json.
 3. In that same text editor, open `{REFERENCE_IMPLEMENTATION}/samples/javaclient/pom.xml` and locate `{alpn-boot.version}xxx{/alpn-boot.version}`. Confirm that the ALPN version matches your JDK version using the table located [here](http://www.eclipse.org/jetty/documentation/current/alpn-chapter.html#alpn-versions). If the versions match no further action is necessary. If the versions do not match, update the `pom.xml` file with the correct ALPN version.  
