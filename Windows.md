@@ -4,7 +4,7 @@
 2. [Clone the Sample App](#2---clone-the-sample-app)
 3. [Install Dependencies](#3---install-dependencies)
 4. [Generate Self-signed Certificates](#4---generating-self-signed-certificates)
-5. [Choose your authentication method](#5---choose-your-authentication-method) - [Node](#5a---build-and-run-a-nodejs-server-authentication)/[Android](#5b---build-and-run-an-android-companion-app-authentication)/[iOS](#5c---build-and-run-an-ios-companion-app-for-authentication)
+5. [Authentication Method](#5---authentication-method)
 6. [Run the Sample App](#6---run-the-sample-app)
 7. [Talk to Alexa](#7---talk-to-alexa)  
 8. [Log Out Instructions](#8---how-to-log-out-of-the-sample-app)
@@ -109,16 +109,7 @@ Make note of the following parameters. You'll need these in a minute or two.
 
 ---
 
-## 5 - Choose your authentication method
-You should now decide if you want your users to authenticate using a website or mobile app. You can only authenticate using one of the following methods at a given time:
-
-* [Build and Run a Node.js Server Authentication](#5a---build-and-run-a-nodejs-server-authentication), **or**
-* [Build and Run an Android Companion App Authentication](#5b---build-and-run-an-android-companion-app-authentication), **or**
-* [Build and Run an iOS Companion App for Authentication](#5c---build-and-run-an-ios-companion-app-for-authentication)
-
-**IMPORTANT:** Only one method can be used at a time. If you want to test authentication using a web site __and__ a mobile companion app (iOS or Android), you can do so by testing the first provisioning method, then [clearing your access token](Clearing-Your-Access-Tokens) and switching to the other provisioning method. For instructions see [Clearing Your Access Token to Change Provisioning Methods](Clearing-Your-Access-Tokens).
-
-### 5a - Build and Run a Node.js Server Authentication
+## 5 - Authentication Method
 
 The following instructions will walk you through building and running the Node.js server for authentication. Looking to authenticate using a mobile app instead? See instructions for [Android](#5b---build-and-run-an-android-companion-app-authentication), and [iOS](#5c---build-and-run-an-ios-companion-app-for-authentication).
 
@@ -142,65 +133,6 @@ To run the server, follow these instructions:
 
 The server is running. You are now ready to run the sample app. Skip to - "[6 - Run the sample app](#6---run-the-sample-app)".
 
-### 5b - Build and Run an Android Companion App Authentication
-
-To build and run the Android companion app, follow these instructions:
-
-1. Generate a `keystore` to sign your app.
-   * Open a command prompt.
-   * Change directories to `{REFERENCE_IMPLEMENTATION}/samples/androidCompanionApp/app/``
-   * On Windows, ensure the JDK bin folder (typically `C:\Program Files\Java\jdkXXX\bin` where XXX is the version of the JDK) is part of your PATH (see [environment variables]()).
-   * Enter the following command: `keytool -genkey -v -keystore keystore.jks -alias androiddebugkey -keyalg RSA -sigalg SHA1withRSA -keysize 2048 -validity 10000`. You will be prompted to enter a password. Enter **android**. You will then be prompted to enter some information about yourself. After you've entered your personal information, you will be prompted for another password. Press Return to use **android** again.
-2. Get your Android app signature. In the same command prompt window, enter the following command: `keytool -list -v -alias androiddebugkey -keystore keystore.jks`. You will be prompted for a password. Enter **android**. When the `keytool` command returns, save the **MD5 certificate fingerprint** and the **SHA256 certificate fingerprint**.
-3. Log in to the [Amazon developer portal](https://developer.amazon.com/login.html).
-4. In the top navigation, click **Alexa** then select **Alexa Voice Service**. Find your project, and click **Edit**, then navigate to the **Security Profile** tab.
-5. From the drop down, select the security profile you created in [Getting Started]().
-6. Click the **Android/Kindle Settings** tab.
-7. Enter the following information:  
-   * **API Key Name:** "Alexa Voice Service Test Android App"
-   * **Package:** com.amazon.alexa.avs.companion
-   * **MD5 Signature:** The MD5 fingerprint you saved in step 2.
-   * **SHA256 Signature:** The SHA256 fingerprint you saved in step 2.
-8. Click **Add an API Key**.
-9. Copy the generated key into a text file and save it as `{REFERENCE_IMPLEMENTATION}/samples/androidCompanionApp/app/src/main/assets/api_key.txt`. You will need to create the **assets** folder.  
-**Note:** Be mindful of whitespace in the path.
-10. Open Android Studio.
-    * In the **Welcome to Android Studio** window, choose **Open an existing Android Studio project**.
-    * In the file chooser, select `{REFERENCE_IMPLEMENTATION}/samples/androidCompanionApp`.
-    * The project should open. If you get an error that says failed to find target with hash string `android-22`, it means you need to load the Android API level 22 SDK. Click the link that says **Open Android SDK Manager** to open the SDK manager. Click the link that says **Deselect All**. Expand **Android 5.1.1 (API 22)** and select **SDK Platform**. Install that package, accepting any necessary license agreements. Once the SDK has installed, close and reopen the project. You will get another error that says failed to find Build Tools revision 22.0.1. Click the link to **Install Build Tools 22.0.1** and sync project. Now the project should open.
-11. Run the Android companion app.  
-    * Click the green right-pointing **play** triangle in the Android Studio task bar at the top of the Android Studio window.
-    * In the device chooser window, select one of the emulators, then click **OK**.
-
-You are now ready to run the sample app. Skip to - "[6 - Run the sample app](#6---run-the-sample-app)".
-
-### 5c - Build and Run an iOS Companion App for Authentication
-
-To see an example of how to obtain a Login with Amazon authorization code from an iOS app, build and run the iOS sample project.
-
-To build and run the iOS mobile app, follow these instructions:
-
-1. Open the iOS sample app in Xcode 7. To do this, double click `{REFERENCE_IMPLEMENTATION}/samples/iOSCompanionApp/AlexaCompanionAppSample.xcodeproj`
-2. [Log in to the Amazon developer portal](https://developer.amazon.com/login.html).
-3. In the top navigation, click **Alexa** then select **Alexa Voice Service**. Find your project, and click **Edit**, then navigate to the **Security Profile** tab.
-4. From the drop down, select the security profile you created in [Getting Started]().
-5. Click the **iOS Settings** tab.
-6. Enter the following information:
-   * **API Key Name:** "Alexa Voice Service test iOS app"
-   * **Bundle ID:** com.amazon.AlexaCompanionAppSample
-7. Click **Add an API Key**
-8. Copy the key to your computer's clipboard.
-9. Add the API key to the Xcode project.
-   * In the Xcode project, make sure the left navigation pane is set to the project navigator by clicking the left-most icon that looks like a file folder at the top of the navigation pane.
-   * Expand *AlexaCompanionAppSample → Application → Supporting Files*, then select `AlexaCompanionAppSample-Info.plist`.
-   * In the middle editing pane, make sure none of the entries are selected.
-   * In the menu bar, select *Editor → Add Item*.
-   * In the combo drop down that appears, type `APIKey` and press return.
-   * Double click within the **Value** column and paste the API key that you copied in step 8. Make sure there is no extra whitespace before and after the value, then press **return**.
-10. Build and run the app in the simulator by clicking the black right-pointing **play** button at the top left of the Xcode window.
-
-You are now ready to run the sample app. Skip to - "[6 - Run the sample app](#6---run-the-sample-app)".
-
 ---
 
 ## 6 - Run the sample app
@@ -221,11 +153,8 @@ Now that you've set up your companion site (server)/companion app for authentica
 6. Run `mvn validate` to ensure the project is correct and that all necessary information is available.
 7. Run `mvn install` to download dependencies and build the sample app.
 8. Run `mvn exec:exec` to run the sample app.
-9. Depending on whether you specified `companionApp` or `companionService` as the `provisioningMethod` in the `config.json`, follow the instructions below for -
-  * Using an [Android](#6b---android-companion-app) or [iOS](#6c---ios-companion-app) App to Obtain Authorization from Login with Amazon, or
-  * Using the [Java Client](#6a---nodejs) to Obtain Authorization from Login with Amazon.
 
-### 6a - Node.js
+### 6 - Node.js
 
 If your provisioning method is `companionService`, follow these instructions:
 
@@ -235,36 +164,6 @@ If your provisioning method is `companionService`, follow these instructions:
 * Enter your Amazon credentials.
 * You will be redirected to a URL beginning with https://localhost:3000/authresponse followed by a query string. The body of the web page will say device tokens ready.
 * Return to the Java application and press **OK**. The sample app is now ready to accept requests.
-
-You're now ready to talk to Alexa. Go to "[Step 7 - Talk to Alexa](#7---talk-to-alexa)".
-
-### 6b - Android Companion App
-
-If your provisioning method is `companionApp` and you followed the instructions above to build and run the Android app, follow these instructions:
-
-* The Android app should be running in the Android emulator on the same computer where you will run the sample app.
-* In the emulator, enter the following address for the device address, then click **Connect**:
-  * **Android:** https://10.0.2.2:8443
-* A gold Login with Amazon button should appear on the screen. Click the button.
-* Enter your Amazon login information and click **Sign in**.
-* In the mobile app, you will see a message that says *Your device is now successfully provisioned and ready to use.* In the sample app, the `Bearer Token` text field should now be filled-in with your access token.  The sample app is now ready to accept requests.
-
-**Note:** You should only attempt to log in to Login with Amazon from either the Android app or the iOS app, not both at the same time. If you want to test out each app separately, once you have successfully tested one of the apps, follow the instructions below for [clearing your access token](Clearing-Your-Access-Tokens) and then test the other app.
-
-You're now ready to talk to Alexa. Go to "[Step 7 - Talk to Alexa](#7---talk-to-alexa)".
-
-### 6c - iOS Companion App
-
-If your provisioning method is `companionApp` and you followed the instructions above to build and run the iOS app, follow these instructions:
-
-* The iOS app should be running in the iOS simulator on the same computer where you will run the sample app.
-* In the simulator, enter the following address for the device address, then click **Connect**:
-  * **iOS:** https://127.0.0.1:8443
-* A gold Login with Amazon button should appear on the screen. Click the button.
-* Enter your Amazon login information and click **Sign in**.
-* In the mobile app, you will see a message that says *Your device is now successfully provisioned and ready to use.* In the sample app, the `Bearer Token` text field should now be filled-in with your access token.  The sample app is now ready to accept requests.
-
-**Note:** You should only attempt to log in to Login with Amazon from either the Android app or the iOS app, not both at the same time. If you want to test out each app separately, once you have successfully tested one of the apps, follow the instructions below for [clearing your access token](Clearing-Your-Access-Tokens) and then test the other app.
 
 You're now ready to talk to Alexa. Go to "[Step 7 - Talk to Alexa](#7---talk-to-alexa)".
 
