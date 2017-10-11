@@ -160,10 +160,9 @@ The server is running. You are now ready to run the sample app and talk to Alexa
 
 ## 6 - Run the sample app
 
-Now that you've set up your companion site (server) for authentication you're ready to run the sample app.
+Now that you've set up your Node server which will help with the authentication, you're ready to run the sample app.
 
-2. Save the config.json.
-3. Open a command prompt (Windows + R key, then type cmd, then press [Enter])
+1. Open a command prompt (Windows + R key, then type cmd, then press [Enter])
 4. Go to the the samples/javaclient` directory by typing:  
 `cd %userprofile%\Documents\AlexaAVS\alexa-avs-sample-app-master\samples\javaclient`
 5. Run `mvn validate` command to ensure the project is correct and that all necessary information is available.
