@@ -54,52 +54,94 @@ You will find an AlexaAVS folder in your Documents folder, this folder contains 
 
 ## 3 - Initial setup
 
-1. Get familiar with the folders and files, you should find:
+1. Get familiar with the folders and files inside AlexaAVS, you should find:
 
-1.1 A folder called alexa-avs-sample-app-master folder which contains the project files, all the changes that we are making through the workshop will happen inside this folder
-1.2 A folder called jdk-8u102-x64, this contains the Java Virtual Machine, a set of tools to compile and build programs written in Java
-1.3 A folder code vlc-2.2.6, this contains a media player that will help us with the audio
-1.4 A folder called node-v8.6.0-win-x64 contains a set of tools to run javascript code
-1.5 A folder called OpenSSL-Win64 contains tools that will help us with security things
-1.6 A folder called apache-maven-3.5.0 which contains tools to assemble programs made in Java
-1.7 A folder called Sublime Text Build 3143 x64 which contains a cool text editor in case you don't have one
+* **alexa-avs-sample-app-master** this folder which contains the project files, all the changes that we are making through the workshop will happen inside this folder.
+* **jdk-8u102-x64**, this contains the Java Virtual Machine, a set of tools to compile and build programs written in Java.
+* **vlc-2.2.6** this folder contains a media player that will help us with the audio.
+* **node-v8.6.0-win-x64** this contains a set of tools to run javascript code.
+* **OpenSSL-Win64** this contains tools that will help us with security things.
+* **apache-maven-3.5.0** which contains tools to assemble programs made in Java.
+* **Sublime Text Build 3143 x64** which contains a cool text editor in case you don't have one.
 
 2. Do a quick test to check the tools
 
-2.1 Checking Java
-2.2 Checking Maven
-2.3 Checking Node.js
-2.4 Checking OpenSSL
-2.5 Checking VLC
+Let's see of the tools we need are working properly:
 
-If everything is working let's move to the next step. If something is not right please ask the teachers :)
+Open a command prompt (Press [Windows Key + R] and then type cmd and then press [Enter]), we are going to type commands to check if the tools are working properly, everything you type a command you should press [Enter] key to run it and see the results.
+
+* **Checking Java**  
+
+Type: java -version, then press [Enter]  
+You should see java version "1.8.0_102" in the first line.
+
+* **Checking Maven**
+
+Type: mvn -version, then press [Enter]  
+You should see at the beginning: Apache Maven 3.5.0....
+
+* **Checking Node.js**
+
+Type: node --version, then press [Enter]  
+You should see v8.6.0
+
+* **Checking OpenSSL**
+
+Type: openssl version, then press [Enter]  
+You should see OpenSSL 0.9.8zh 14 Jan 2016
+
+If everything is working let's move to the next step. If something's not right please ask the teachers :)
 
 ---
 
 ## 4 - Generating Self Signed Certificates
 
-Now this is the part when we start building our alexa, first we need to generate certificates, we need certificates to let Amazon Alexa services know who we are.
+Now this is the part when we start building our Alexa, first we need to generate certificates, we need certificates to let Amazon Alexa services know who we are.
 
+Open Sublime Text using the icon in your desktop.
 
-3. Change directories to `alexa_avs_sample-app-master > samples > javaclient` and open the file `ssl.cnf` with your favorite text editor. Replace all placeholder values that start with `YOUR_`.  
-   **Note:** `countryName` must be two characters (e.g. US). If it is not two characters, certificate creation will fail. Additionally, if you will be accessing your device from any IP or DNS entry besides localhost (127.0.0.1 or 10.0.2.2), you must add the additional IP or or DNS entries to `[alt_names]`. One situation where you will need to add entries to `[alt_names]` is if you are going to authenticate using an Android or iOS companion app from a device instead of from the Android or iOS emulators on the same machine as the Node.js server and sample app.
-4. Open a command prompt.
-5. Change directories to `{REFERENCE_IMPLEMENTATION}\samples\javaclient`.
-6. Type: `set OPENSSL_CONF={OpenSSL installation location}\bin\openssl.cfg`.
-7. Run the certificate generation script: `generate.bat`.
-8. During generation you will be prompted for some information (save this information -- you'll need it later):
-   * When prompted for a `productID`, enter the `productID` (or Device Type ID) listed under "Device Type Info" in the [Amazon developer portal](https://developer.amazon.com/edw/home.html#/).
-   * When prompted for a `serial number`, enter your product's serial number. For prototyping purposes we recommend using: 123456.
-   * When prompted for a `password`, create a password (just don't forget it -- you'll need this soon). For prototyping purposes we recommend leaving password blank.
-9. Edit the configuration file for the Node.js server. The configuration file is located in `{REFERENCE_IMPLEMENTATION}\samples\companionService\config.js`.
-   * Set `sslKey` to `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\server\\node.key`.
-   * Set `sslCert` to `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\server\\node.crt`.
-   * Set `sslCaCert` to `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\ca\\ca.crt`.
-10. Edit the configuration file for the sample app. The configuration file is located at `{REFERENCE_IMPLEMENTATION}\samples\javaclient\config.json`.
-    * Set `companionApp.sslKeyStore` to `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\server\\jetty.pkcs12`.
-    * Set `companionApp.sslKeyStorePassphrase` to the password entered in the certificate generation script.
+1. The first file we need to edit is ssl.cnf, which contains the information OpenSSL needs to generate the certificates.
+
+To do so:
+
+Click File, Open, Go to: Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient > ssl.cnf
+
+2. Go to line 15, and replace the word your country name by US. Then Save the file clicking File > Save
+
+The line 15 should look like this after the change
+
+countryName             = US                 # C=
+
+3. Open a command prompt. (press Windows + R key then type cmd, then press [Enter])
+4. We need to run the script generate.bat which is located in the folder AlexaAVS/alexa-avs-sample-app-master/samples/javaclient
+
+So let's go to that place using the command
+
+type: `cd C:\%userprofile%\Documents\AlexaAVS\alexa-avs-sample-app-master\samples\javaclient` [then press Enter]
+
+Now we should be in that place, let's run the script:  
+
+type `generate.bat` then press [Enter]  
+
+This will start asking you for productID, type: `alexa_workshop`, then press [Enter]  
+Then it will ask you for serial number, type: `123456`, then press [Enter]  
+THen it will ask you for a password, just press [Enter] to skip this step.  
+
+5. We need to tell Node where our certificates are:  
+
+Edit the configuration file for the Node.js server. With you editor click File, then Open, then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > companionService, select config.js then click Open.
+   * In line 17 we need to set the value of `clientId`, replace `YOUR_CLIENT_ID_HERE` with the cliendId value you see in the developer website.
+   * In line 18 we need to set the value of `clientSecret`, replace `YOUR_CLIENT_SECRET_HERE` with the clientSecret value you see in the developer website.
+   * In line 23 we need to set the value of `sslKey`, replace `YOUR_SSL_KEY_HERE` for    `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\server\\node.key`.
+   * In line 24, we need to set the value of `sslCert`, replace `YOUR_SSL_CERT_HERE ` for `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\server\\node.crt`.
+   * In line 25, we need to set the value of `sslCaCert`, replace `YOUR_SSL_CA_CERT_HERE ` for `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\ca\\ca.crt`.
+   * In line 27 replace `YOUR_PRODUCT_ID_HERE` for `alexa_workshop` and replace `YOUR_SERIAL_NUMBER_HERE` for `123456`.
+
+10. Edit the configuration file for the sample app. With you editor click File, then Open, then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient, select config.json then click Open.
+
+ The configuration file is located at `{REFERENCE_IMPLEMENTATION}\samples\javaclient\config.json`.
+
     * Set `companionService.sslClientKeyStore` to `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\client\\client.pkcs12`.
-    * Set `companionService.sslClientKeyStorePassphrase` to the password entered in the certificate generation script.
     * Set `companionService.sslCaCert` to `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\ca\\ca.crt`.
 
 ---
