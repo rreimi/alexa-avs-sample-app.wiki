@@ -13,7 +13,7 @@
 
 ## Overview
 
-The following instructions will walk you through cloning (or downloading) the sample app and downloading dependencies on **Windows**. You can also set this up on a [Raspberry Pi](Raspberry-Pi), [Mac](Mac), or [Linux](Linux).
+The following instructions will walk you through the workshop to build your own alexa in your PC.
 
 ---
 
@@ -50,32 +50,38 @@ Make note of the following parameters. You'll need these in a minute or two.
 
 ## 2 - Get the required files
 
-1. Clone the sample app into the directory of your choosing. Open command prompt, navigate to the appropriate directory and type the following:  
-
-    git clone https://github.com/alexa/alexa-avs-sample-app.git
-
-   Further instructions will reference this location as {REFERENCE_IMPLEMENTATION}.  
-
-   If you're not familiar with Git or you prefer to [download a zip click here](https://github.com/alexa/alexa-avs-sample-app/archive/master.zip).
+You will find an AlexaAVS folder in your Documents folder, this folder contains old the files and tools you need to run this workshop.
 
 ## 3 - Initial setup
 
-1. Get familiar with the folders and files
-2. Run the set_variables.bat This script will allow us to find the tool we need the moment we need it
-3. Open a prompt terminal (TODO add instructions)
-4. Type java -version and press [Enter]
-5. Type mvn -version and press [Enter]
-.....
+1. Get familiar with the folders and files, you should find:
 
-If everything is working let's move to the next step
+1.1 A folder called alexa-avs-sample-app-master folder which contains the project files, all the changes that we are making through the workshop will happen inside this folder
+1.2 A folder called jdk-8u102-x64, this contains the Java Virtual Machine, a set of tools to compile and build programs written in Java
+1.3 A folder code vlc-2.2.6, this contains a media player that will help us with the audio
+1.4 A folder called node-v8.6.0-win-x64 contains a set of tools to run javascript code
+1.5 A folder called OpenSSL-Win64 contains tools that will help us with security things
+1.6 A folder called apache-maven-3.5.0 which contains tools to assemble programs made in Java
+1.7 A folder called Sublime Text Build 3143 x64 which contains a cool text editor in case you don't have one
+
+2. Do a quick test to check the tools
+
+2.1 Checking Java
+2.2 Checking Maven
+2.3 Checking Node.js
+2.4 Checking OpenSSL
+2.5 Checking VLC
+
+If everything is working let's move to the next step. If something is not right please ask the teachers :)
 
 ---
 
 ## 4 - Generating Self Signed Certificates
 
-1. Download and install [OpenSSL](http://slproweb.com/products/Win32OpenSSL.html).
-2. Add the OpenSSL `bin` folder to the Windows PATH (see environment variables).
-3. Change directories to `{REFERENCE_IMPLEMENTATION}\samples\javaclient` and open `ssl.cnf` with your favorite text editor. Replace all placeholder values that start with `YOUR_`.  
+Now this is the part when we start building our alexa, first we need to generate certificates, we need certificates to let Amazon Alexa services know who we are.
+
+
+3. Change directories to `alexa_avs_sample-app-master > samples > javaclient` and open the file `ssl.cnf` with your favorite text editor. Replace all placeholder values that start with `YOUR_`.  
    **Note:** `countryName` must be two characters (e.g. US). If it is not two characters, certificate creation will fail. Additionally, if you will be accessing your device from any IP or DNS entry besides localhost (127.0.0.1 or 10.0.2.2), you must add the additional IP or or DNS entries to `[alt_names]`. One situation where you will need to add entries to `[alt_names]` is if you are going to authenticate using an Android or iOS companion app from a device instead of from the Android or iOS emulators on the same machine as the Node.js server and sample app.
 4. Open a command prompt.
 5. Change directories to `{REFERENCE_IMPLEMENTATION}\samples\javaclient`.
