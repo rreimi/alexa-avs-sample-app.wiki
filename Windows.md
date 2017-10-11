@@ -95,7 +95,7 @@ Open Sublime Text using the icon in your desktop.
 
 1. The first file we need to edit is **ssl.cnf**, which contains the information OpenSSL needs to generate the certificates. To do so, do the following:
 
-Click File, Open, Go to: Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient > ssl.cnf
+Click File, Open File..., Go to: Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient > ssl.cnf
 
 2. Go to line 15, and replace the word `YOUR_COUNTRY_NAME` by `US`. Then Save the file clicking File > Save
 
