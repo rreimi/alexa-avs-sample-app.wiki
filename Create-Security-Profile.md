@@ -13,8 +13,8 @@ After you've registered for an Amazon developer account, you'll need to create a
 
 On this page you'll provide information about your product. In this case, the Alexa PC project.
 
-1. Product Name - The display name in the developer portal, and what is displayed to users when they register the product with Amazon.
-2. Product ID - Provide a simple identifier for your product.
+1. Product Name - The display name in the developer portal, type Alexa Workshop.
+2. Product ID - Type: alexa_workshop.
 3. When asked if your product is an app or device, select **Device**.  
 4. When asked if your product will use a companion app, select **Yes**.
 5. For Product Category, select **Other**, and enter "Alexa PC Project on GitHub".
