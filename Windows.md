@@ -104,9 +104,9 @@ The line 15 should look like this after the change
 `countryName             = US                 # C=`
 
 3. Open a command prompt. (press Windows + R key then type cmd, then press [Enter])
-4. We need to run the script generate.bat which is located in the folder AlexaAVS > alexa-avs-sample-app-master > samples > javaclient
+4. We need to run the script generate.bat in the command prompt window, the script is located in the directory AlexaAVS > alexa-avs-sample-app-master > samples > javaclient so we need to go there first:
 
-So let's go to that place using the command
+let's go to that place using the command:
 
 type: `cd %userprofile%\Documents\AlexaAVS\alexa-avs-sample-app-master\samples\javaclient` [then press Enter]
 
@@ -118,9 +118,9 @@ This will start asking you for productID, type: `alexa_workshop`, then press [En
 Then it will ask you for serial number, type: `123456`, then press [Enter]  
 THen it will ask you for a password, just press [Enter] to skip this step.  
 
-5. We need to tell Node where our certificates are:  
+5. We need to tell Node where our certificates are, we can do that by editing the following configuration file: 
 
-Edit the configuration file for the Node.js server. With you editor click File, then Open, then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > companionService, select config.js then click Open.  
+With you editor click File, then Open, then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > companionService, select config.js then click Open.  
    * In line 17 we need to set the value of `clientId`, replace `YOUR_CLIENT_ID_HERE` with the cliendId value you see in the developer website.
    * In line 18 we need to set the value of `clientSecret`, replace `YOUR_CLIENT_SECRET_HERE` with the clientSecret value you see in the developer website.
    * In line 23 we need to set the value of `sslKey`, replace `YOUR_SSL_KEY_HERE` for    `..\\..\\samples\\javaclient\\certs\\server\\node.key`.
