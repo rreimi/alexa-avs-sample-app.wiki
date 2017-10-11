@@ -120,7 +120,7 @@ THen it will ask you for a password, just press [Enter] to skip this step.
 
 5. We need to tell Node where our certificates are, we can do that by editing the following configuration file: 
 
-With you editor click File, then Open, then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > companionService, select config.js then click Open.  
+With you editor click File, then Open File..., then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > companionService, select config.js then click Open.  
    * In line 17 we need to set the value of `clientId`, replace `YOUR_CLIENT_ID_HERE` with the cliendId value you see in the developer website.
    * In line 18 we need to set the value of `clientSecret`, replace `YOUR_CLIENT_SECRET_HERE` with the clientSecret value you see in the developer website.
    * In line 23 we need to set the value of `sslKey`, replace `YOUR_SSL_KEY_HERE` for    `..\\..\\samples\\javaclient\\certs\\server\\node.key`.
