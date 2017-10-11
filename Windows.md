@@ -1,8 +1,8 @@
 ﻿## On this page
 
 1. [Prerequisites](#1---prerequisites)
-2. [Clone the Sample App](#2---get-the-required-files)
-3. [Install Dependencies](#3---initial-setup)
+2. [Get the required files](#2---get-the-required-files)
+3. [Initial Setup](#3---initial-setup)
 4. [Generate Self-signed Certificates](#4---generating-self-signed-certificates)
 5. [Authentication Method](#5---authentication-method)
 6. [Run the Sample App](#6---run-the-sample-app)
