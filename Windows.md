@@ -123,10 +123,10 @@ THen it will ask you for a password, just press [Enter] to skip this step.
 With you editor click File, then Open File..., then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > companionService, select config.js then click Open.  
    * In line 17 we need to set the value of `clientId`, replace `YOUR_CLIENT_ID_HERE` with the cliendId value you see in the developer website.
    * In line 18 we need to set the value of `clientSecret`, replace `YOUR_CLIENT_SECRET_HERE` with the clientSecret value you see in the developer website.
-   * In line 23 we need to set the value of `sslKey`, replace `YOUR_SSL_KEY_HERE` for    `..\\..\\samples\\javaclient\\certs\\server\\node.key`.
-   * In line 24, we need to set the value of `sslCert`, replace `YOUR_SSL_CERT_HERE ` for `..\\..\\samples\\javaclient\\certs\\server\\node.crt`.
-   * In line 25, we need to set the value of `sslCaCert`, replace `YOUR_SSL_CA_CERT_HERE ` for `..\\..\\samples\\javaclient\\certs\\ca\\ca.crt`.
-   * In line 27 replace `YOUR_PRODUCT_ID_HERE` for `alexa_workshop` and replace `YOUR_SERIAL_NUMBER_HERE` for `123456`.
+   * In line 23 we need to set the value of `sslKey`, replace `YOUR_SSL_KEY_HERE` for    ..\\..\\samples\\javaclient\\certs\\server\\node.key
+   * In line 24, we need to set the value of `sslCert`, replace `YOUR_SSL_CERT_HERE ` for ..\\..\\samples\\javaclient\\certs\\server\\node.crt
+   * In line 25, we need to set the value of `sslCaCert`, replace `YOUR_SSL_CA_CERT_HERE ` for ..\\..\\samples\\javaclient\\certs\\ca\\ca.crt
+   * In line 27 replace `YOUR_PRODUCT_ID_HERE` for `alexa_workshop` and replace `YOUR_SERIAL_NUMBER_HERE` for 123456
 
 10. Edit the configuration file for the sample app. With you editor click File, then Open, then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient, select config.json then click Open.
 
