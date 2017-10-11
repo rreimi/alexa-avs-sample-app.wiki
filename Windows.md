@@ -72,25 +72,25 @@ Open a command prompt (Press [Windows Key + R] and then type cmd and then press 
 
 * **Checking Java**  
 
-Type: java -version, then press [Enter]  
-You should see java version "1.8.0_102" in the first line.
+Type: `java -version`, then press [Enter]  
+You should see `java version "1.8.0_102"` in the first line.
 
 * **Checking Maven**
 
-Type: mvn -version, then press [Enter]  
-You should see at the beginning: Apache Maven 3.5.0....
+Type: `mvn -version`, then press [Enter]  
+You should see at the beginning: `Apache Maven 3.5.0....`
 
 * **Checking Node.js**
 
-Type: node --version, then press [Enter]  
-You should see v8.6.0
+Type: `node --version`, then press [Enter]  
+You should see `v8.6.0`
 
 * **Checking OpenSSL**
 
-Type: openssl version, then press [Enter]  
-You should see OpenSSL 0.9.8zh 14 Jan 2016
+Type: `openssl version`, then press [Enter]  
+You should see `OpenSSL 0.9.8zh ... 14 Jan 2016`
 
-If everything is working let's move to the next step. If something's not right please ask the teachers :)
+If everything is working let's move to the next step. If something's not right please **ask the teachers :)**
 
 ---
 
@@ -100,7 +100,7 @@ Now this is the part when we start building our Alexa, first we need to generate
 
 Open Sublime Text using the icon in your desktop.
 
-1. The first file we need to edit is ssl.cnf, which contains the information OpenSSL needs to generate the certificates.
+1. The first file we need to edit is **ssl.cnf**, which contains the information OpenSSL needs to generate the certificates.
 
 To do so:
 
@@ -110,10 +110,10 @@ Click File, Open, Go to: Documents > AlexaAVS > alexa-avs-sample-app-master > sa
 
 The line 15 should look like this after the change
 
-countryName             = US                 # C=
+`countryName             = US                 # C=`
 
 3. Open a command prompt. (press Windows + R key then type cmd, then press [Enter])
-4. We need to run the script generate.bat which is located in the folder AlexaAVS/alexa-avs-sample-app-master/samples/javaclient
+4. We need to run the script generate.bat which is located in the folder AlexaAVS > alexa-avs-sample-app-master > samples > javaclient
 
 So let's go to that place using the command
 
@@ -129,7 +129,7 @@ THen it will ask you for a password, just press [Enter] to skip this step.
 
 5. We need to tell Node where our certificates are:  
 
-Edit the configuration file for the Node.js server. With you editor click File, then Open, then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > companionService, select config.js then click Open.
+Edit the configuration file for the Node.js server. With you editor click File, then Open, then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > companionService, select config.js then click Open.  
    * In line 17 we need to set the value of `clientId`, replace `YOUR_CLIENT_ID_HERE` with the cliendId value you see in the developer website.
    * In line 18 we need to set the value of `clientSecret`, replace `YOUR_CLIENT_SECRET_HERE` with the clientSecret value you see in the developer website.
    * In line 23 we need to set the value of `sslKey`, replace `YOUR_SSL_KEY_HERE` for    `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\server\\node.key`.
@@ -141,55 +141,39 @@ Edit the configuration file for the Node.js server. With you editor click File, 
 
  The configuration file is located at `{REFERENCE_IMPLEMENTATION}\samples\javaclient\config.json`.
 
-    * Set `companionService.sslClientKeyStore` to `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\client\\client.pkcs12`.
-    * Set `companionService.sslCaCert` to `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\ca\\ca.crt`.
+    * In line 15, set `companionService.sslClientKeyStore` by replacing YOUR_SSL_CLIENT_KEY_STORE for  `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\client\\client.pkcs12`.
+    * In line 17, set `companionService.sslCaCert` by replacing YOUR_SSL_CA_CERT for `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\ca\\ca.crt`.
 
 ---
 
 ## 5 - Authentication Method
 
-The following instructions will walk you through building and running the Node.js server for authentication. Looking to authenticate using a mobile app instead? See instructions for [Android](#5b---build-and-run-an-android-companion-app-authentication), and [iOS](#5c---build-and-run-an-ios-companion-app-for-authentication).
-
-**NOTE:** The server implementation does not use persistent storage; everything is stored in memory. Therefore, if you shut down the server, you will lose your tokens.
+The following instructions will walk you through building and running the Node.js server for authentication. This will allow us to request permissions to Amazon to access Alexa Voice services using our account.
 
 To run the server, follow these instructions:
 
 1. Open a command prompt.
-2. Change directories to `{REFERENCE_IMPLEMENTATION}/samples/companionService`
-3. To install dependencies, type: `npm install`.
-4. In a web browser, visit the [Login with Amazon developer portal](https://developer.amazon.com/lwa/sp/overview.html).
-5. Near the top of the page, select your security profile from the drop down menu and click **Confirm**.
-6. Enter a privacy policy URL beginning with `http://` or `https://`. For this example, you can enter a fake URL such as `http://example.com`. Optionally, you can choose to upload an image, which will be shown on the Login with Amazon consent page. Click **Save**.
-7. Next to **Security Profile**, click **Show Client ID and Client Secret**. This will display your client ID and client secret. Save these values.
-8. In your favorite text editor, open `{REFERENCE_IMPLEMENTATION}/samples/companionService/config.js` and edit the following values:
-   * `clientId`: Paste in your client ID as a string.
-   * `clientSecret`: Paste in your client secret as a string.
-   * `products`: The products object consists of a key that should be the same as the product ID (also referred to as **Device Type ID**) that you set up in the developer portal and an array of unique product identifiers. For this project, the array should be a single value, and match the serial number you entered while [generating certificates]().
-9. Save the `config.js`.
-10. From your command prompt, run the following: `npm start`.
+2. Change directories to the companionService folder by typing  
+`cd C:\%userprofile%\Documents\AlexaAVS\alexa-avs-sample-app-master\samples\companionService` [then press Enter]  
 
-The server is running. You are now ready to run the sample app. Skip to - "[6 - Run the sample app](#6---run-the-sample-app)".
+3. To install dependencies (software that we need), type: `npm install`. This process might take some minutes.
+4. When the previous command run the following: `npm start`.
+
+You should see something like server is running at localhost:3000
+
+The server is running. You are now ready to run the sample app and talk to Alexa :)
 
 ---
 
 ## 6 - Run the sample app
 
-Now that you've set up your companion site (server)/companion app for authentication you're ready to run the sample app.
-
-1. In your favorite text editor, open `{REFERENCE_IMPLEMENTATION}/samples/javaclient/config.json` and edit the following values:
-
-    `productId`: Enter my_device as a string.
-    `dsn`: Enter the same alphanumeric string that you entered for the unique product identifier in the products object in the server's config.js as a string. For example, use 123456.
-    `provisioningMethod`: If you want to use either the Android or iOS sample app, enter `companionApp`. Otherwise, enter `companionService`.
+Now that you've set up your companion site (server) for authentication you're ready to run the sample app.
 
 2. Save the config.json.
-3. In that same text editor, open `{REFERENCE_IMPLEMENTATION}/samples/javaclient/pom.xml` and locate `{alpn-boot.version}xxx{/alpn-boot.version}`. Confirm that the ALPN version matches your JDK version, the value should be 8.1.9.v20160720. You can also use the table located [here](http://www.eclipse.org/jetty/documentation/current/alpn-chapter.html#alpn-versions). If the versions match no further action is necessary. If the versions do not match, update the `pom.xml` file with the correct ALPN version.  
-   **IMPORTANT**: If your JDK version is newer than what's listed in the table, please use the latest ALPN version listed.  
-4. Open a command prompt.
 5. Change directories to `{REFERENCE_IMPLEMENTATION}/samples/javaclient`
-6. Run `mvn validate` to ensure the project is correct and that all necessary information is available.
-7. Run `mvn install` to download dependencies and build the sample app.
-8. Run `mvn exec:exec` to run the sample app.
+6. Run `mvn validate` command to ensure the project is correct and that all necessary information is available.
+7. Run `mvn install` command to download dependencies and build the sample app.
+8. Run `mvn exec:exec` command to run the sample app.
 
 ### 6 - Node.js
 
@@ -199,7 +183,7 @@ If your provisioning method is `companionService`, follow these instructions:
 * Copy the URL from the popup window and paste it into a web browser. In this example, the URL to copy and paste is `https://localhost:3000/provision/d340f629bd685deeff28a917`. Note that, due to the use of a self-signed certificate, you will see a warning about an insecure website. This is expected. It is safe to ignore the warnings during testing.
 * You will be taken to a Login with Amazon web page.
 * Enter your Amazon credentials.
-* You will be redirected to a URL beginning with https://localhost:3000/authresponse followed by a query string. The body of the web page will say device tokens ready.
+* You will be redirected to a URL beginning with https://localhost:3000/authresponse followed by a query string. The body of the web page will say **device tokens ready**.
 * Return to the Java application and press **OK**. The sample app is now ready to accept requests.
 
 You're now ready to talk to Alexa. Go to "[Step 7 - Talk to Alexa](#7---talk-to-alexa)".
