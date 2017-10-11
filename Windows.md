@@ -66,7 +66,7 @@ You will find an AlexaAVS folder in your Documents folder, this folder contains 
 
 2. Do a quick test to check the tools
 
-Let's see of the tools we need are working properly:
+Let's see if the tools we need are working properly:
 
 Open a command prompt (Press [Windows Key + R] and then type cmd and then press [Enter]), we are going to type commands to check if the tools are working properly, everything you type a command you should press [Enter] key to run it and see the results.
 
