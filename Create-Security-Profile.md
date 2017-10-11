@@ -11,15 +11,15 @@ After you've registered for an Amazon developer account, you'll need to create a
 
 **Product Information**
 
-On this page you'll provide information about your product. In this case, the Raspberry Pi project.
+On this page you'll provide information about your product. In this case, the Alexa PC project.
 
 1. Product Name - The display name in the developer portal, and what is displayed to users when they register the product with Amazon.
 2. Product ID - Provide a simple identifier for your product.
 3. When asked if your product is an app or device, select **Device**.  
 4. When asked if your product will use a companion app, select **Yes**.
-5. For Product Category, select **Other**, and enter "Rapsberry Pi Project on GitHub".
+5. For Product Category, select **Other**, and enter "Alexa PC Project on GitHub".
    ![](assets/avs-device-type-info.png)
-6. Enter a brief description. For example: My first Pi project.  
+6. Enter a brief description. For example: My first Alexa project.  
 7. When asked how users will interact with your product, select **Touch-initiated** and **Hands-free**.  
 8. You can skip uploading an image for now. This content is used on the manage your content and devices screen on amazon.com.  
 9. When asked if you will distribute this project, select **No**.  
