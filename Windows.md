@@ -139,10 +139,10 @@ Edit the configuration file for the Node.js server. With you editor click File, 
 
 10. Edit the configuration file for the sample app. With you editor click File, then Open, then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient, select config.json then click Open.
 
- The configuration file is located at `{REFERENCE_IMPLEMENTATION}\samples\javaclient\config.json`.
+The configuration file is located at {REFERENCE_IMPLEMENTATION}\samples\javaclient\config.json.
 
-    * In line 15, set `companionService.sslClientKeyStore` by replacing YOUR_SSL_CLIENT_KEY_STORE for  `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\client\\client.pkcs12`.
-    * In line 17, set `companionService.sslCaCert` by replacing YOUR_SSL_CA_CERT for `{REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\ca\\ca.crt`.
+* In line 15, set companionService.sslClientKeyStore by replacing YOUR_SSL_CLIENT_KEY_STORE for  {REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\client\\client.pkcs12.
+* In line 17, set companionService.sslCaCert by replacing YOUR_SSL_CA_CERT for {REFERENCE_IMPLEMENTATION}\\samples\\javaclient\\certs\\ca\\ca.crt.
 
 ---
 
@@ -175,9 +175,7 @@ Now that you've set up your companion site (server) for authentication you're re
 7. Run `mvn install` command to download dependencies and build the sample app.
 8. Run `mvn exec:exec` command to run the sample app.
 
-### 6 - Node.js
-
-If your provisioning method is `companionService`, follow these instructions:
+Follow these instructions:
 
 * A window should pop up with a message that says something similar to *Please register your device by visiting the following website on any system and following the instructions: https://localhost:3000/provision/d340f629bd685deeff28a917*. Don't press **OK** until you've obtained your tokens.
 * Copy the URL from the popup window and paste it into a web browser. In this example, the URL to copy and paste is `https://localhost:3000/provision/d340f629bd685deeff28a917`. Note that, due to the use of a self-signed certificate, you will see a warning about an insecure website. This is expected. It is safe to ignore the warnings during testing.
