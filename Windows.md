@@ -106,7 +106,7 @@ To do so:
 
 Click File, Open, Go to: Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient > ssl.cnf
 
-2. Go to line 15, and replace the word your country name by US. Then Save the file clicking File > Save
+2. Go to line 15, and replace the word `YOUR_COUNTRY_NAME` by `US`. Then Save the file clicking File > Save
 
 The line 15 should look like this after the change
 
@@ -170,10 +170,12 @@ The server is running. You are now ready to run the sample app and talk to Alexa
 Now that you've set up your companion site (server) for authentication you're ready to run the sample app.
 
 2. Save the config.json.
-5. Change directories to `{REFERENCE_IMPLEMENTATION}/samples/javaclient`
-6. Run `mvn validate` command to ensure the project is correct and that all necessary information is available.
-7. Run `mvn install` command to download dependencies and build the sample app.
-8. Run `mvn exec:exec` command to run the sample app.
+3. Open a command prompt (Windows + R key, then type cmd, then press [Enter])
+4. Go to the the samples/javaclient` directory by typing:  
+`cd %userprofile%\Documents\AlexaAVS\alexa-avs-sample-app-master\samples\javaclient`
+5. Run `mvn validate` command to ensure the project is correct and that all necessary information is available.
+6. Run `mvn install` command to download dependencies and build the sample app.
+7. Run `mvn exec:exec` command to run the sample app.
 
 Follow these instructions:
 
