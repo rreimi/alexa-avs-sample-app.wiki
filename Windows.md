@@ -150,7 +150,7 @@ To run the server, follow these instructions:
 `cd %userprofile%\Documents\AlexaAVS\alexa-avs-sample-app-master\samples\companionService` [then press Enter]  
 
 3. To install dependencies (software that we need), type: `npm install`. This process might take some minutes.
-4. When the previous command run the following: `npm start`.
+4. When the previous command finishes type the following: `npm start` and press [Enter]
 
 You should see something like server is running at localhost:3000
 
