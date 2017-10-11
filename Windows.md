@@ -128,10 +128,14 @@ With you editor click File, then Open File..., then go to  Documents > AlexaAVS 
    * In line 25, we need to set the value of `sslCaCert`, replace `YOUR_SSL_CA_CERT_HERE ` for **..\\..\\samples\\javaclient\\certs\\ca\\ca.crt**
    * In line 27 replace `YOUR_PRODUCT_ID_HERE` for `alexa_workshop` and replace `YOUR_SERIAL_NUMBER_HERE` for **123456**
 
-10. Edit the configuration file for the sample app. With you editor click File, then Open, then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient, select config.json then click Open.
+When you finish, Click on menu File > Save, to save your changes.
+
+10. No we need to tell our Alexa app where the certificates are. To do it, using your editor click File, then Open File.., then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient, select config.json then click Open.
 
 * In line 15, set companionService.sslClientKeyStore by replacing YOUR_SSL_CLIENT_KEY_STORE for  certs\\client\\client.pkcs12.
 * In line 17, set companionService.sslCaCert by replacing YOUR_SSL_CA_CERT for certs\\ca\\ca.crt.
+
+When you finish, Click on menu File > Save, to save your changes.
 
 ---
 
