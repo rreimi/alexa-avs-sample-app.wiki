@@ -152,7 +152,7 @@ To run the server, follow these instructions:
 3. To install dependencies (software that we need), type: `npm install`. This process might take some minutes.
 4. When the previous command finishes type the following: `npm start` and press [Enter]
 
-You should see something like server is running at localhost:3000
+You should see something like server Listening on port 3000
 
 The server is running. You are now ready to run the sample app and talk to Alexa :)
 
