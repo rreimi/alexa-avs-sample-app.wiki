@@ -66,7 +66,7 @@ Open a command prompt (Press [Windows Key + R] and then type cmd and then press 
 * **Checking Java**  
 
 Type: `java -version`, then press [Enter]  
-You should see `java version "1.8.0_102"` in the first line.
+You should see `java version "1.8.0_144"` in the first line.
 
 * **Checking Maven**
 
