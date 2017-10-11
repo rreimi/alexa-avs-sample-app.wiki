@@ -88,7 +88,7 @@ You should see `v8.6.0`
 * **Checking OpenSSL**
 
 Type: `openssl version`, then press [Enter]  
-You should see `OpenSSL 0.9.8zh ... 14 Jan 2016`
+You should see `OpenSSL 1.1.0f  25 May 2017`
 
 If everything is working let's move to the next step. If something's not right please **ask the teachers :)**
 
@@ -117,7 +117,7 @@ The line 15 should look like this after the change
 
 So let's go to that place using the command
 
-type: `cd C:\%userprofile%\Documents\AlexaAVS\alexa-avs-sample-app-master\samples\javaclient` [then press Enter]
+type: `cd %userprofile%\Documents\AlexaAVS\alexa-avs-sample-app-master\samples\javaclient` [then press Enter]
 
 Now we should be in that place, let's run the script:  
 
@@ -154,7 +154,7 @@ To run the server, follow these instructions:
 
 1. Open a command prompt.
 2. Change directories to the companionService folder by typing  
-`cd C:\%userprofile%\Documents\AlexaAVS\alexa-avs-sample-app-master\samples\companionService` [then press Enter]  
+`cd %userprofile%\Documents\AlexaAVS\alexa-avs-sample-app-master\samples\companionService` [then press Enter]  
 
 3. To install dependencies (software that we need), type: `npm install`. This process might take some minutes.
 4. When the previous command run the following: `npm start`.
