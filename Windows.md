@@ -93,9 +93,7 @@ Now this is the part when we start building our Alexa, first we need to generate
 
 Open Sublime Text using the icon in your desktop.
 
-1. The first file we need to edit is **ssl.cnf**, which contains the information OpenSSL needs to generate the certificates.
-
-To do so:
+1. The first file we need to edit is **ssl.cnf**, which contains the information OpenSSL needs to generate the certificates. To do so, do the following:
 
 Click File, Open, Go to: Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient > ssl.cnf
 
