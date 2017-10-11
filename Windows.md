@@ -39,13 +39,6 @@ Make note of the following parameters. You'll need these in a minute or two.
 * `ClientID`, and
 * `ClientSecret`
 
-**Important:** Make sure your **Allowed Origins** and **Allowed Return URLs** are set under **Security Profile > Web Settings** (see [Create a device and security profile](Create-Security-Profile)):
-
-![](assets/allowed-origins.png)
-
-* **Allowed Origins:** https://localhost:3000  
-* **Allowed Return URLs:** https://localhost:3000/authresponse
-
 ---
 
 ## 2 - Get the required files
