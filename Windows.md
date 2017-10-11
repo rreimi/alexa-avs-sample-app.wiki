@@ -172,7 +172,7 @@ Now that you've set up your Node server which will help with the authentication,
 
 Follow these instructions:
 
-* A window should pop up with a message that says something similar to *Please register your device by visiting the following website on any system and following the instructions: https://localhost:3000/provision/d340f629bd685deeff28a917*. Don't press **OK** until you've obtained your tokens.
+* A window should pop up with a message that says something similar to *Please register your device by visiting the following website on any system and following the instructions: https:\/\/localhost:3000/provision/d340f629bd685deeff28a917*. Don't press **OK** until you've obtained your tokens.
 * Copy the URL from the popup window and paste it into a web browser. In this example, the URL to copy and paste is `https://localhost:3000/provision/d340f629bd685deeff28a917`. Note that, due to the use of a self-signed certificate, you will see a warning about an insecure website. This is expected. It is safe to ignore the warnings during testing.
 * You will be taken to a Login with Amazon web page.
 * Enter your Amazon credentials.
