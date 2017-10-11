@@ -48,7 +48,7 @@ Make note of the following parameters. You'll need these in a minute or two.
 
 ---
 
-## 2 - Clone the Sample App
+## 2 - Get the required files
 
 1. Clone the sample app into the directory of your choosing. Open command prompt, navigate to the appropriate directory and type the following:  
 
@@ -58,27 +58,16 @@ Make note of the following parameters. You'll need these in a minute or two.
 
    If you're not familiar with Git or you prefer to [download a zip click here](https://github.com/alexa/alexa-avs-sample-app/archive/master.zip).
 
-## 3 - Install dependencies
+## 3 - Initial setup
 
-1. Download [VLC media player here](http://www.videolan.org/). The architecture (32 or 64-bit) of the VLC media player must match the architecture of the Java Developement Kit (JDK) you have installed (or will install later in these instructions).
-2. After you've installed VLC, set the following environment variables:
-   * **VLC_PATH**: point this to the VLC installation without using whitespace.
-     For example, if the path to your VLC installation is `C:\Program Files\VideoLAN\VLC`, the environment variable to set is `C:\Progra~1\VideoLAN\VLC`.
-   * To set an environment variable in Windows, follow these steps:
-     1. Go to Control Panel.
-     2. Go to System.
-     3. Select "Advanced system settings."
-     4. Select the "Environment Variables..." button near the bottom.
-     5. Under "System variables" click New...
-     6. Set the values:
-        * Variable name: `VLC_PATH`
-        * Variable value: `C:\Progra~1\VideoLAN\VLC`
-     7. Close system settings pane.       
-3. Download and install [Node.js](https://nodejs.org/en/download/).
-4. Ensure you have JDK version 8 installed. If JDK is not installed or you need to update from a previous version, [you can download version 8 here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-   **Note:** As mentioned earlier, please ensure that your JDK's architecture matches the architecture for VLC (Step 3).
-5. Download [Maven](https://maven.apache.org/download.cgi) and follow the instructions for [Installing Apache Maven](https://maven.apache.org/install.html).
-6. If you plan to authenticate using an Android companion app, download [Android Studio](https://developer.android.com/studio/index.html). If you plan to authenticate using an iOS companion app, download [Xcode 7 for Mac from the Mac App Store](https://developer.apple.com/xcode/download/).
+1. Get familiar with the folders and files
+2. Run the set_variables.bat This script will allow us to find the tool we need the moment we need it
+3. Open a prompt terminal (TODO add instructions)
+4. Type java -version and press [Enter]
+5. Type mvn -version and press [Enter]
+.....
+
+If everything is working let's move to the next step
 
 ---
 
