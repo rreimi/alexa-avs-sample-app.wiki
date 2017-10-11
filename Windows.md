@@ -139,8 +139,6 @@ Edit the configuration file for the Node.js server. With you editor click File, 
 
 10. Edit the configuration file for the sample app. With you editor click File, then Open, then go to  Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient, select config.json then click Open.
 
-The configuration file is located at {REFERENCE_IMPLEMENTATION}\samples\javaclient\config.json.
-
 * In line 15, set companionService.sslClientKeyStore by replacing YOUR_SSL_CLIENT_KEY_STORE for  certs\\client\\client.pkcs12.
 * In line 17, set companionService.sslCaCert by replacing YOUR_SSL_CA_CERT for certs\\ca\\ca.crt.
 
@@ -148,12 +146,12 @@ The configuration file is located at {REFERENCE_IMPLEMENTATION}\samples\javaclie
 
 ## 5 - Authentication Method
 
-The following instructions will walk you through building and running the Node.js server for authentication. This will allow us to request permissions to Amazon to access Alexa Voice services using our account.
+The following instructions will walk you through building and running the Node.js server for authentication. This will allow us to request permission to Amazon to access Alexa Voice services using our account.
 
 To run the server, follow these instructions:
 
-1. Open a command prompt.
-2. Change directories to the companionService folder by typing  
+1. Open a command prompt. (Windows + R key, then type cmd, then press [Enter])
+2. Change directories to the companionService folder by typing:  
 `cd %userprofile%\Documents\AlexaAVS\alexa-avs-sample-app-master\samples\companionService` [then press Enter]  
 
 3. To install dependencies (software that we need), type: `npm install`. This process might take some minutes.
