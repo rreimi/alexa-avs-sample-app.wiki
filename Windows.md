@@ -120,7 +120,7 @@ Open Sublime Text again, then click File, then Open File..., then go to  Documen
    * In line 23 we need to set the value of `sslKey`, replace `YOUR_SSL_KEY_HERE` for    **..\\..\\samples\\javaclient\\certs\\server\\node.key**
    * In line 24, we need to set the value of `sslCert`, replace `YOUR_SSL_CERT_HERE ` for **..\\..\\samples\\javaclient\\certs\\server\\node.crt**
    * In line 25, we need to set the value of `sslCaCert`, replace `YOUR_SSL_CA_CERT_HERE ` for **..\\..\\samples\\javaclient\\certs\\ca\\ca.crt**
-   * In line 27 replace `YOUR_PRODUCT_ID_HERE` for `alexa_workshop` and replace `YOUR_SERIAL_NUMBER_HERE` for **123456**
+   * In line 27 replace `YOUR_PRODUCT_ID_HERE` for **alexa_workshop** and replace `YOUR_SERIAL_NUMBER_HERE` for **123456**
 
 When you finish, Click on menu File > Save, to save your changes.
 
