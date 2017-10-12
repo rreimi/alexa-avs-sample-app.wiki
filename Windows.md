@@ -17,11 +17,6 @@ The following instructions will walk you through the workshop to build your own 
 
 ---
 
-## Terms of Service
-By using the sample app and its dependencies, you agree to the [AVS Terms and Agreements](https:\\//developer.amazon.com/public/solutions/alexa/alexa-voice-service/support/terms-and-agreements).
-
----
-
 ## 1 - Prerequisites
 
 ### a. Register for an Amazon developer account
