@@ -91,17 +91,11 @@ If everything is working let's move to the next step. If something's not right p
 
 Now this is the part when we start building our Alexa, first we need to generate certificates, we need certificates to let Amazon Alexa services know who we are.
 
-Open Sublime Text using the icon in your desktop.
-
 1. The first file we need to edit is **ssl.cnf**, which contains the information OpenSSL needs to generate the certificates. To do so, do the following:
 
-Click File, Open File..., Go to: Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient > ssl.cnf
+Open Sublime Text using the icon in your desktop. Then click File, Open File..., Go to: Documents > AlexaAVS > alexa-avs-sample-app-master > samples > javaclient > ssl.cnf
 
-2. Go to line 15, and replace the word `YOUR_COUNTRY_NAME` by `US`. Then Save the file clicking File > Save
-
-The line 15 should look like this after the change
-
-`countryName             = US                 # C=`
+2. Go to line 15, and replace the word `YOUR_COUNTRY_NAME` by `US`. Then Save the file clicking File > Save, You can close Sublime Text after that.
 
 3. Open a command prompt. (press Windows + R key then type cmd, then press [Enter])
 4. We need to run the script generate.bat in the command prompt window, the script is located in the directory AlexaAVS > alexa-avs-sample-app-master > samples > javaclient so we need to go there first:
